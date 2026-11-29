@@ -49,21 +49,22 @@ All techniques demonstrated were performed in authorized environments. Do not at
 
 ## Machines
 
-| Machine    | Difficulty | OS      | Writeup               |
-| ---------- | ---------- | ------- | --------------------- |
-| Connected  | Easy       | Linux   | [View](Connected.md)  |
-| Paperwork  | Easy       | Linux   | [View](Paperwork.md)  |
-| Management | Easy       | Linux   | [View](Management.md) |
-| Cohort     | Easy       | Linux   | [View](Cohort.md)     |
-| Enigma     | Easy       | Linux   | [View](Enigma.md)     |
-| DevHub     | Medium     | Linux   | [View](DevHub.md)     |
-| MakeSense  | Medium     | Linux   | [View](MakeSense.md)  |
-| Bedside    | Medium     | Linux   | [View](Bedside.md)    |
-| Stream     | Medium     | Linux   | [View](Stream.md)     |
-| DutyBound  | Medium     | Linux   | [View](DutyBound.md)  |
-| Touch      | Easy       | Windows | [View](Touch.md)      |
-| Layover    | Medium     | Linux   | [View](Layover.md)    |
-| Unclaimed  | Medium     | Windows | [View](Unclaimed.md)  |
+| Machine      | Difficulty | OS      | Writeup                 |
+| ------------ | ---------- | ------- | ----------------------- |
+| Connected    | Easy       | Linux   | [View](Connected.md)    |
+| Paperwork    | Easy       | Linux   | [View](Paperwork.md)    |
+| Management   | Easy       | Linux   | [View](Management.md)   |
+| Cohort       | Easy       | Linux   | [View](Cohort.md)       |
+| Enigma       | Easy       | Linux   | [View](Enigma.md)       |
+| DevHub       | Medium     | Linux   | [View](DevHub.md)       |
+| MakeSense    | Medium     | Linux   | [View](MakeSense.md)    |
+| Bedside      | Medium     | Linux   | [View](Bedside.md)      |
+| Stream       | Medium     | Linux   | [View](Stream.md)       |
+| DutyBound    | Medium     | Linux   | [View](DutyBound.md)    |
+| Touch        | Easy       | Windows | [View](Touch.md)        |
+| Layover      | Medium     | Linux   | [View](Layover.md)      |
+| Unclaimed    | Medium     | Windows | [View](Unclaimed.md)    |
+| DanglingTree | Medium     | Windows | [View](DanglingTree.md) |
 
 
 ## Goals
