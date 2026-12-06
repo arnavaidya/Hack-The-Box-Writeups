@@ -65,6 +65,7 @@ All techniques demonstrated were performed in authorized environments. Do not at
 | Layover      | Medium     | Linux   | [View](Layover.md)      |
 | Unclaimed    | Medium     | Windows | [View](Unclaimed.md)    |
 | DanglingTree | Medium     | Windows | [View](DanglingTree.md) |
+| Spindle      | Easy       | Linux   | [View](Spindle.md)      |
 
 
 ## Goals
