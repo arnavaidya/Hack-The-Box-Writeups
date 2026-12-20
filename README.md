@@ -66,6 +66,8 @@ All techniques demonstrated were performed in authorized environments. Do not at
 | Unclaimed    | Medium     | Windows | [View](Unclaimed.md)    |
 | DanglingTree | Medium     | Windows | [View](DanglingTree.md) |
 | Spindle      | Easy       | Linux   | [View](Spindle.md)      |
+| Darkness     | Easy       | Windows | [View](Darkness.md)     |
+
 
 
 ## Goals
