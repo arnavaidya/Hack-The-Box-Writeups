@@ -67,6 +67,7 @@ All techniques demonstrated were performed in authorized environments. Do not at
 | DanglingTree | Medium     | Windows | [View](DanglingTree.md) |
 | Spindle      | Easy       | Linux   | [View](Spindle.md)      |
 | Darkness     | Easy       | Windows | [View](Darkness.md)     |
+| FailStation  | Medium     | Linux   | [View](FailStation.md)  |
 
 
 
